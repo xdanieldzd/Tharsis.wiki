@@ -5,15 +5,15 @@ _Note: The games listed are examples. The same formats &mdash; especially image 
 ### Images
 |Format|Extensions|Games|
 |---|---|---|
-|[STEX](FileFormats/STEX)|.stex|Etrian Odyssey IV (3DS)<br>Persona Q (3DS)<br>Shin Megami Tensei IV (3DS)|
-|[TMX0](FileFormats/TMX0)|.tmx|Etrian Odyssey IV (3DS)<br>Shin Megami Tensei IV (3DS)<br>Persona 3 Portable (PSP)|
+|[STEX](FileFormatSTEX)|.stex|Etrian Odyssey IV (3DS)<br>Persona Q (3DS)<br>Shin Megami Tensei IV (3DS)|
+|[TMX0](FileFormatTMX0)|.tmx|Etrian Odyssey IV (3DS)<br>Shin Megami Tensei IV (3DS)<br>Persona 3 Portable (PSP)|
 
 ### Text
 |Format|Extensions|Games|
 |---|---|---|
-|[MSG2](FileFormats/MSG2)|.mbm|Etrian Odyssey IV (3DS)|
+|[MSG2](FileFormatMSG2)|.mbm|Etrian Odyssey IV (3DS)|
 
 ### Archives
 |Format|Extensions|Games|
 |---|---|---|
-|[HPIH](FileFormats/HPIH)|.hpi + .hpb|Etrian Odyssey Untold (3DS)|
+|[HPIH](FileFormatHPIH)|.hpi + .hpb|Etrian Odyssey Untold (3DS)|
