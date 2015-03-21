@@ -17,4 +17,4 @@ _Note: The games listed are examples. The same formats &mdash; especially image 
 ### Archives
 |Format|Extensions|Games|
 |---|---|---|
-|[HPIH](FileFormatHPIH)|.hpi + .hpb|Etrian Odyssey Untold (3DS)|
+|[HPIH](FileFormatHPIH) (partially)|.hpi + .hpb|Etrian Odyssey Untold (3DS)|
